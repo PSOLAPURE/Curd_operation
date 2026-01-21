@@ -1,0 +1,81 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\solap\\source\\repos\\CRUDExample\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{406FC130-B8C5-43C3-A29A-F6763AE4FF6C}|CURDTests\\CURDTests.csproj|c:\\users\\solap\\source\\repos\\crudexample\\curdtests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{406FC130-B8C5-43C3-A29A-F6763AE4FF6C}|CURDTests\\CURDTests.csproj|solutionrelative:curdtests\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{406FC130-B8C5-43C3-A29A-F6763AE4FF6C}|CURDTests\\CURDTests.csproj|c:\\users\\solap\\source\\repos\\crudexample\\curdtests\\mymath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{406FC130-B8C5-43C3-A29A-F6763AE4FF6C}|CURDTests\\CURDTests.csproj|solutionrelative:curdtests\\mymath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D8A64A-25B9-4769-B862-CCCACC0F3908}|CRUDExample\\CRUDExample.csproj|c:\\users\\solap\\source\\repos\\crudexample\\crudexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D8A64A-25B9-4769-B862-CCCACC0F3908}|CRUDExample\\CRUDExample.csproj|solutionrelative:crudexample\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyMath.cs",
+              "DocumentMoniker": "C:\\Users\\solap\\source\\repos\\CRUDExample\\CURDTests\\MyMath.cs",
+              "RelativeDocumentMoniker": "CURDTests\\MyMath.cs",
+              "ToolTip": "C:\\Users\\solap\\source\\repos\\CRUDExample\\CURDTests\\MyMath.cs",
+              "RelativeToolTip": "CURDTests\\MyMath.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T09:19:54.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\solap\\source\\repos\\CRUDExample\\CURDTests\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "CURDTests\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\solap\\source\\repos\\CRUDExample\\CURDTests\\UnitTest1.cs",
+              "RelativeToolTip": "CURDTests\\UnitTest1.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T09:07:43.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\solap\\source\\repos\\CRUDExample\\CRUDExample\\Program.cs",
+              "RelativeDocumentMoniker": "CRUDExample\\Program.cs",
+              "ToolTip": "C:\\Users\\solap\\source\\repos\\CRUDExample\\CRUDExample\\Program.cs",
+              "RelativeToolTip": "CRUDExample\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T08:49:29.886Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
